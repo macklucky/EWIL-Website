@@ -1,12 +1,315 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="description" content="Empowering Women in Law at Cornell"><title>Legal Journal | Empowering Women in Law at Cornell</title><link rel="stylesheet" href="style.css"></head><body><nav class="site-nav" aria-label="Main navigation">
-<a class="brand" href="index.html"><img src="assets/EWIL Logo.jpg" alt="EWIL logo"></a>
-<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-<div class="nav-links">
-<a href="index.html">Home</a><a href="about.html">About Our Club</a><a href="team.html">Our Team</a>
-<a href="events.html">Events</a><a href="join.html">Join Us</a><a href="journal.html">Legal Journal</a><a href="faq.html">FAQ</a>
-</div></nav><main><section class="coming-soon"><div class="logo-small"><img src="assets/EWIL Logo.jpg" alt="EWIL logo"></div>
-<p class="eyebrow">Legal Journal</p><h1>Coming soon!</h1><p>EWIL's legal journal is currently in development. Check back soon for student writing and legal perspectives.</p></section></main><footer class="site-footer"><div class="footer-inner">
-<div class="footer-brand"><img src="assets/EWIL Logo.jpg" alt="EWIL logo"><div><strong>Empowering Women in Law</strong><span>Cornell University</span></div></div>
-<div class="footer-links"><a href="https://www.instagram.com/ewilcornell/" target="_blank" rel="noopener">Instagram @ewilcornell</a>
-<a href="mailto:empoweringwomeninlawcornell@gmail.com">empoweringwomeninlawcornell@gmail.com</a></div>
-</div></footer><script src="script.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Empowering Women in Law Legal Journal at Cornell University">
+  <title>Legal Journal | Empowering Women in Law at Cornell</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .journal-section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 50px 24px;
+    }
+
+    .journal-section h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .journal-description {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .writer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .writer-card {
+      background: var(--white, #fffdf9);
+      padding: 18px 18px 25px;
+      text-align: center;
+      box-shadow: 0 18px 50px rgba(60, 35, 45, 0.08);
+    }
+
+    .writer-headshot {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      margin-bottom: 20px;
+      background: #f3c7d5;
+    }
+
+    .writer-placeholder {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #f3c7d5;
+      color: #a64b6b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .writer-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+    }
+
+    .linkedin-link {
+      display: inline-block;
+      color: #a64b6b;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid #e784a4;
+      padding-bottom: 3px;
+    }
+
+    .linkedin-link:hover {
+      color: #78334c;
+    }
+
+    .publications-section {
+      text-align: center;
+      background: var(--cream, #f8f3ec);
+      padding: 50px 24px;
+    }
+
+    @media (max-width: 900px) {
+      .writer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 650px) {
+      .writer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+      }
+
+      .writer-card {
+        padding: 12px 12px 20px;
+      }
+
+      .writer-card h3 {
+        font-size: 1rem;
+      }
+    }
+
+    @media (max-width: 350px) {
+      .writer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="index.html">
+      <img src="assets/EWIL Logo.jpg" alt="EWIL logo">
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Our Club</a>
+      <a href="team.html">Our Team</a>
+      <a href="events.html">Events</a>
+      <a href="join.html">Join Us</a>
+      <a href="journal.html" aria-current="page">Legal Journal</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="page-intro compact">
+      <p class="eyebrow">Legal Journal</p>
+      <h1>EWIL Legal Journal</h1>
+      <p>
+        A platform for undergraduate students to explore
+        legal issues, engage in legal writing, and share
+        their perspectives.
+      </p>
+    </section>
+
+    <section class="publications-section">
+      <h2>Our Publications</h2>
+      <p>Coming soon!</p>
+    </section>
+
+    <section class="journal-section">
+      <h2>Meet Our Journal Writers</h2>
+      <p class="journal-description">
+        Fall 2026
+      </p>
+
+      <div class="writer-grid">
+
+        <article class="writer-card">
+          <div class="writer-placeholder" aria-hidden="true">BR</div>
+          <h3>Bhavani Rupee</h3>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/elizabeth-zhuge.jpg"
+               alt="Elizabeth Zhuge"
+               loading="lazy">
+          <h3>Elizabeth Zhuge</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/elizabeth-zhuge/"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/gina-li.jpg"
+               alt="Gina Li"
+               loading="lazy">
+          <h3>Gina Li</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/jingyue-li-318904441"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/hannah-blackhall.jpg"
+               alt="Hannah Blackhall"
+               loading="lazy">
+          <h3>Hannah Blackhall</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/hannah-blackhall-a2bb76371"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/jacqueline-militello.jpg"
+               alt="Jacqueline Militello"
+               loading="lazy">
+          <h3>Jacqueline Militello</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/jacqueline-militello-4bb0503a5"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/marianna-wineinger.jpg.png"
+               alt="Marianna Wineinger"
+               loading="lazy">
+          <h3>Marianna Wineinger</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/marianna-w-92029b383"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/nishtha-roy.jpg"
+               alt="Nishtha Roy"
+               loading="lazy">
+          <h3>Nishtha Roy</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/nishtharoy07"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/sahana-srikanth.jpg"
+               alt="Sahana Srikanth"
+               loading="lazy">
+          <h3>Sahana Srikanth</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/sahana-srikanth-434b8427b/"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/samiksha-sanjeev.jpg.png"
+               alt="Samiksha Sanjeev"
+               loading="lazy">
+          <h3>Samiksha Sanjeev</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/samiksha007/"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+        <article class="writer-card">
+          <img class="writer-headshot"
+               src="assets/sheridan-stewart.jpg"
+               alt="Sheridan Stewart"
+               loading="lazy">
+          <h3>Sheridan Stewart</h3>
+          <a class="linkedin-link"
+             href="https://www.linkedin.com/in/sheridan-stewart"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/EWIL Logo.jpg" alt="EWIL logo">
+        <div>
+          <strong>Empowering Women in Law</strong>
+          <span>Cornell University</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.instagram.com/ewilcornell/"
+           target="_blank" rel="noopener noreferrer">
+          Instagram @ewilcornell
+        </a>
+
+        <a href="mailto:empoweringwomeninlawcornell@gmail.com">
+          empoweringwomeninlawcornell@gmail.com
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
